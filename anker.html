@@ -557,6 +557,47 @@
 
 </div>
 
+<!-- CARD IMAGE SIS D11 (VERTICAL SCROLL GALLERY) -->
+<div 
+  class="card relative group project-card overflow-hidden rounded-xl"
+  data-aos="fade-up"
+  data-aos-offset="80"
+  data-aos-delay="600"
+  data-aos-duration="800"
+  data-aos-easing="ease-in-out"
+  data-aos-once="true"
+  data-category="Ecom"
+>
+
+  <!-- Spinner Overlay -->
+  <div class="absolute inset-0 flex items-center justify-center bg-black z-10" id="spinner-cardsisd11">
+    <div class="w-14 h-14 rounded-full border-t-4 border-white border-opacity-30 animate-spin flex items-center justify-center bg-black">
+      <img src="./Image/favicon2.webp" class="w-6 h-6 object-contain" />
+    </div>
+  </div>
+
+  <!-- Project Image -->
+  <img 
+    src="./Image/Thumb-D11.webp"
+    alt="Campaign Project SIS"
+    class="w-full h-auto rounded-xl opacity-0 transition-opacity duration-300 cursor-pointer"
+    onload="handleImageLoaded(this, 'spinner-cardsisd11')"
+    onclick="openGalleryModal('cardsis-galleryd11')"
+    data-spinner="spinner-cardsisd11"
+  />
+
+  <!-- Hover Overlay -->
+  <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col justify-center items-center opacity-0 transition-opacity duration-300 group-hover:opacity-100 pointer-events-none rounded-xl px-4">
+    <p class="text-white text-center mb-2 text-base sm:text-lg lg:text-xl transform transition-transform duration-300 group-hover:scale-110">
+      Ecom
+    </p>
+    <div class="bg-white/50 rounded-full px-2 sm:px-3 py-0.5">
+      <span class="text-xs sm:text-sm lg:text-base">SIS + Background Livestream</span>
+    </div>
+  </div>
+
+</div>
+
 <!-- CARD IMAGE 3 -->
 <div 
   class="card relative group project-card" 
@@ -1289,6 +1330,73 @@ class="
   </div>
 </div>
 
+<!-- CARDSIS GALLERY D11 (VERTICAL SCROLL) -->
+<div id="cardsis-galleryd11" class="gallery-modal">
+
+  <!-- CLOSE -->
+<button
+  onclick="closeGalleryModal('cardsis-galleryd11')"
+  class="
+    sticky top-0 left-0
+    w-full h-14
+    flex items-center pl-4
+    bg-black
+    text-white text-3xl font-bold
+    hover:text-gray-400 transition
+    z-[50]
+
+    md:absolute md:top-4 md:left-4
+    md:w-auto md:h-auto
+    md:bg-transparent md:text-4xl
+  "
+>
+  &times;
+</button>
+
+  <!-- CONTENT -->
+<div class="
+  scroll-x
+  w-full h-full
+  flex flex-col
+  gap-6
+  px-4
+  pt-5 pb-10
+  overflow-y-auto
+  cursor-grab
+
+      [-webkit-overflow-scrolling:touch]
+      [-ms-overflow-style:none]
+      [scrollbar-width:none]
+      [&::-webkit-scrollbar]:hidden
+    "
+  >
+
+
+    <div class="max-w-[900px] mx-auto flex flex-col gap-6">
+      <img src="./Image/1-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/2-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/3-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/4-1-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/4-2-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/5-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/6-1-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/6-2-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/6-3-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/7-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/8-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/9-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/10-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/11-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/12-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/13-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/14-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/15-D11.webp" class="w-full rounded-xl" />
+      <img src="./Image/Live-D11-1.webp" class="w-full rounded-xl" />
+      <img src="./Image/Live-TML.webp" class="w-full rounded-xl" />
+    </div>
+
+  </div>
+</div>
 
 <!-- JS -->
 <script>
